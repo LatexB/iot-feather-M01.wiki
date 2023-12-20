@@ -9,7 +9,8 @@ The idea behind this project was to exchange it between students group and work 
 
 ## Usage
 Weather station allows user to check temperature, illuminance and pressure with the use of included sensors. In addition, station uses the OpenWeatherMap API and can request the data about temperature of user's current location and three pre-defined Polish cities: Warsaw, Cracow and Gdansk. To allow connection with the internet world there is a need to enter WIFI SSID and password. There is no need of PC serial connection.
-**User is able to navigate through available options with display shield connected with the Feather board. **
+
+`User is able to navigate through available options with display shield connected with the Feather board.`
 
 View Get Started page for setup. Go to page Deep Dive for more information.
 
