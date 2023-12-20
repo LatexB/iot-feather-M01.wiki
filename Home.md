@@ -12,7 +12,7 @@ Weather station allows user to check temperature, illuminance and pressure with 
 
 `User is able to navigate through available options with display shield connected with the Feather board.`
 
-View Get Started page for setup. Go to page Deep Dive for more information.
+View Get Started page for [Setup](https://github.com/LatexB/iot-feather-M01/wiki/Setup). Go to page [Deep Dive](https://github.com/LatexB/iot-feather-M01/wiki/Deep-dive) for more information.
 
 ## Next milestones
 * Allow user to use the board without need of internet connection - Offline mode
