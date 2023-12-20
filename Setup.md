@@ -1,3 +1,5 @@
+## Quick Startup
+
 To use MCU as the weather station it is necessary to edit the code. Project was build with the usage of PlatformIO framework. It is available as Visual Studio Code extension or CLI tool. In the project structure there is a two config files that require edit:
 1. WifiConfigExample.h
 1. ApiConfigExample.h
@@ -25,7 +27,7 @@ Adafruit Feather M0 WiFi - ATSAMD21 pinout
 
 
 ***
-
+## Example connections
 Image below shows example of connecting the sensors to the main MCU with the breadboard.
 
 
